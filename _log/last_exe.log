@@ -1,23 +1,27 @@
-2026-12-12 01:19:39+0000 [INFO] - Process started.
-2026-12-12 01:19:39+0000 [INFO] - API credentials refreshed.
-2026-12-12 01:19:39+0000 [INFO] - YouTube service created successfully.
-2026-12-12 01:19:39+0000 [INFO] - Iterative research for 233 YouTube channels.
-2026-12-12 01:21:03+0000 [INFO] - Add statistics for 80 video(s).
-2026-12-12 01:21:36+0000 [INFO] - Addition to "Banger Radar": 9 video(s).
-2026-12-12 01:21:42+0000 [INFO] - Addition to "Release Radar": 36 video(s).
-2026-12-12 01:22:27+0000 [INFO] - Addition to "Entertainment & Gaming": 9 video(s).
-2026-12-12 01:22:31+0000 [INFO] - Addition to "ASMR & Relaxation": 1 video(s).
-2026-12-12 01:22:31+0000 [INFO] - No addition necessary for Release Radar
-2026-12-12 01:22:31+0000 [INFO] - Checking retention for playlist "🧠 Educational content (Private)" (retention: 30 days)
-2026-12-12 01:22:32+0000 [INFO] - Removing 3 expired video(s) from "🧠 Educational content (Private)"
-2026-12-12 01:22:33+0000 [INFO] - Checking retention for playlist "🍿🎮 Entertainment & Gaming (Private)" (retention: 7 days)
-2026-12-12 01:22:33+0000 [INFO] - Removing 9 expired video(s) from "🍿🎮 Entertainment & Gaming (Private)"
-2026-12-12 01:22:37+0000 [INFO] - Checking retention for playlist "💤 ASMR & Relaxation (Private)" (retention: 10 days)
-2026-12-12 01:22:37+0000 [INFO] - No expired videos in "💤 ASMR & Relaxation (Private)"
-2026-12-12 01:22:37+0000 [INFO] - Checking ended streams for playlist "🎧🔴 Music Lives"
-2026-12-12 01:22:37+0000 [INFO] - No ended streams in "🎧🔴 Music Lives"
-2026-12-12 01:22:37+0000 [INFO] - Checking ended streams for playlist "🍿🔴 My streams (Private)"
-2026-12-12 01:22:37+0000 [INFO] - No ended streams in "🍿🔴 My streams (Private)"
-2026-12-12 01:22:39+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
-2026-12-12 01:22:39+0000 [INFO] - Quota spent: 3598 units (315 API call(s), budget 7000, daily quota 10000).
-2026-12-12 01:22:39+0000 [INFO] - Process ended.
+2026-12-12 23:54:12+0000 [INFO] - Process started.
+2026-12-12 23:54:12+0000 [INFO] - API credentials refreshed.
+2026-12-12 23:54:12+0000 [INFO] - YouTube service created successfully.
+2026-12-12 23:54:12+0000 [INFO] - Iterative research for 233 YouTube channels.
+2026-12-12 23:55:34+0000 [INFO] - No change to apply on historical data for following delta: 1 week(s)
+2026-12-12 23:55:34+0000 [INFO] - No change to apply on historical data for following delta: 4 week(s)
+2026-12-12 23:55:34+0000 [INFO] - No change to apply on historical data for following delta: 24 week(s)
+2026-12-12 23:55:34+0000 [INFO] - Add statistics for 39 video(s).
+2026-12-12 23:55:51+0000 [INFO] - Addition to "Banger Radar": 6 video(s).
+2026-12-12 23:55:56+0000 [INFO] - Addition to "Release Radar": 12 video(s).
+2026-12-12 23:56:14+0000 [INFO] - Addition to "Educational content": 1 video(s).
+2026-12-12 23:56:14+0000 [INFO] - Addition to "Entertainment & Gaming": 6 video(s).
+2026-12-12 23:56:18+0000 [INFO] - Addition to "ASMR & Relaxation": 1 video(s).
+2026-12-12 23:56:19+0000 [INFO] - No addition necessary for Release Radar
+2026-12-12 23:56:19+0000 [INFO] - Checking retention for playlist "🧠 Educational content (Private)" (retention: 30 days)
+2026-12-12 23:56:19+0000 [INFO] - Removing 1 expired video(s) from "🧠 Educational content (Private)"
+2026-12-12 23:56:20+0000 [INFO] - Checking retention for playlist "🍿🎮 Entertainment & Gaming (Private)" (retention: 7 days)
+2026-12-12 23:56:20+0000 [INFO] - Removing 4 expired video(s) from "🍿🎮 Entertainment & Gaming (Private)"
+2026-12-12 23:56:21+0000 [INFO] - Checking retention for playlist "💤 ASMR & Relaxation (Private)" (retention: 10 days)
+2026-12-12 23:56:22+0000 [INFO] - Removing 1 expired video(s) from "💤 ASMR & Relaxation (Private)"
+2026-12-12 23:56:22+0000 [INFO] - Checking ended streams for playlist "🎧🔴 Music Lives"
+2026-12-12 23:56:22+0000 [INFO] - No ended streams in "🎧🔴 Music Lives"
+2026-12-12 23:56:22+0000 [INFO] - Checking ended streams for playlist "🍿🔴 My streams (Private)"
+2026-12-12 23:56:23+0000 [INFO] - No ended streams in "🍿🔴 My streams (Private)"
+2026-12-12 23:56:24+0000 [INFO] - Repository Secret 'CREDS_B64' updated successfully.
+2026-12-12 23:56:24+0000 [INFO] - Quota spent: 1844 units (276 API call(s), budget 7000, daily quota 10000).
+2026-12-12 23:56:24+0000 [INFO] - Process ended.
