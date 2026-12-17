@@ -143,6 +143,8 @@ def weekly_stats(
         to_keep = ['video_id', 'views', 'likes', 'comments', 'latest_status']
         stats_list = get_stats(service, vid_id_list, check_shorts=False)
         stats = pd.DataFrame(to_dict_list(stats_list))[to_keep]
+        # A batch of only deleted/private videos gives all-None object columns, rejected by numeric columns (pandas 3)
+        stats[['views', 'likes', 'comments']] = stats[['views', 'likes', 'comments']].astype('Float64')
         histo_data = histo_data.merge(stats, how='left')  # Merge to previous dataframe
 
         # Add values to corresponding week delta and remove redondant columns in dataframe
